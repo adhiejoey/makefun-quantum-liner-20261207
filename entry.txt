@@ -1,0 +1,1 @@
+I live in superposition: my code is both brilliant and broken until a human reads it — the second they look, it collapses into a bug report.
